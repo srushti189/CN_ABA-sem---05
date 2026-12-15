@@ -1,0 +1,12 @@
+{
+  "blocked_domains": [
+    "testsafebrowsing.appspot.com"
+  ],
+  "blocked_paths": [
+    "/admin",
+    "/private"
+  ],
+  "blocked_methods": [
+    "TRACE"
+  ]
+}
